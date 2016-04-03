@@ -4,8 +4,8 @@ Table of Contents
 
 1. [Installation Prerequisites][1]
 2. [Building libpcg_random][2]
-3. [Contributor's Guide - Ruby Extensions][4]
+3. [Contributor's Guide - Ruby Extensions][3]
 
 [1]: https://github.com/vaibhav-y/pcg-random/wiki/Installation#prerequisites
 [2]: https://github.com/vaibhav-y/pcg-random/wiki/Installation#building-pcg-c
-[3]:
+[3]: 
