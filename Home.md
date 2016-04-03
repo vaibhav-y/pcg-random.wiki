@@ -1,6 +1,6 @@
 Welcome to the PCG-Random wiki!
 
-Table of Contents
+## Table of Contents
 
 1. [Installation Prerequisites][1]
 2. [Building libpcg_random][2]
