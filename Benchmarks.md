@@ -94,3 +94,97 @@ PCGRandom.new   0.290000   0.000000   0.290000 (  0.294843)
 Random.new      0.740000   0.020000   0.760000 (  0.757198)
 PCGRandom.new   0.280000   0.000000   0.280000 (  0.275489)
 ```
+
+## Random output generation
+
+### PCGRandom.bytes(512)
+```bash
+Benchmark of Random.bytes(512) vs PCGRandom.bytes(512)
+==================================================
+
+Benchmark created around: 2016-04-03 05:49:39 +0000
+
+Running for: 100000 iterations
+
+Rehearsal --------------------------------------------------------
+Random.bytes(512)      0.130000   0.020000   0.150000 (  0.155791)
+PCGRandom.bytes(512)   0.720000   0.000000   0.720000 (  0.716286)
+----------------------------------------------- total: 0.870000sec
+
+                           user     system      total        real
+Random.bytes(512)      0.110000   0.010000   0.120000 (  0.119539)
+PCGRandom.bytes(512)   0.720000   0.010000   0.730000 (  0.727703)
+```
+
+### PCGRandom#rand
+```bash
+Benchmark of Random#rand vs PCGRandom#rand
+==================================================
+
+Benchmark created around: 2016-04-03 05:44:24 +0000
+
+Running for: 100000 iterations
+
+Rehearsal --------------------------------------------------
+Random#rand      0.010000   0.000000   0.010000 (  0.012286)
+PCGRandom#rand   0.010000   0.000000   0.010000 (  0.010599)
+----------------------------------------- total: 0.020000sec
+
+                     user     system      total        real
+Random#rand      0.010000   0.000000   0.010000 (  0.007442)
+PCGRandom#rand   0.020000   0.000000   0.020000 (  0.009475)
+```
+### PCGRandom#rand(Fixnum)
+```bash
+Benchmark of Random#rand(Fixnum) vs PCGRandom#rand(Fixnum)
+==================================================
+
+Benchmark created around: 2016-04-03 05:44:24 +0000
+
+Running for: 100000 iterations
+
+Rehearsal ----------------------------------------------------------
+Random#rand(Fixnum)      0.000000   0.000000   0.000000 (  0.009732)
+PCGRandom#rand(Fixnum)   0.020000   0.000000   0.020000 (  0.010716)
+------------------------------------------------- total: 0.020000sec
+
+                             user     system      total        real
+Random#rand(Fixnum)      0.010000   0.000000   0.010000 (  0.009434)
+PCGRandom#rand(Fixnum)   0.010000   0.000000   0.010000 (  0.011090)
+```
+### PCGRandom#rand(Bignum)
+```bash
+Benchmark of Random#rand(Bignum) vs PCGRandom#rand(Bignum)
+==================================================
+
+Benchmark created around: 2016-04-03 05:44:24 +0000
+
+Running for: 100000 iterations
+
+Rehearsal ----------------------------------------------------------
+Random#rand(Bignum)      0.030000   0.000000   0.030000 (  0.035028)
+PCGRandom#rand(Bignum)   0.030000   0.000000   0.030000 (  0.029023)
+------------------------------------------------- total: 0.060000sec
+
+                             user     system      total        real
+Random#rand(Bignum)      0.030000   0.000000   0.030000 (  0.033505)
+PCGRandom#rand(Bignum)   0.030000   0.000000   0.030000 (  0.030436)
+```
+### PCGRandom#rand(Float)
+```bash
+Benchmark of Random#rand(Float) vs PCGRandom#rand(Float)
+==================================================
+
+Benchmark created around: 2016-04-03 05:44:24 +0000
+
+Running for: 100000 iterations
+
+Rehearsal ---------------------------------------------------------
+Random#rand(Float)      0.010000   0.000000   0.010000 (  0.009500)
+PCGRandom#rand(Float)   0.010000   0.000000   0.010000 (  0.012542)
+------------------------------------------------ total: 0.020000sec
+
+                            user     system      total        real
+Random#rand(Float)      0.010000   0.000000   0.010000 (  0.009108)
+PCGRandom#rand(Float)   0.010000   0.000000   0.010000 (  0.012377)
+```
