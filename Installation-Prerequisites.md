@@ -2,7 +2,7 @@
 1. A modern C-compiler (GCC 4.8+ or Clang 3.5+ are verified to be working)
 2. Patched source code for the pcg-c library. 
 [Link to zip](https://github.com/vaibhav-y/pcg-c/archive/master.zip), 
-[Patch]()
+[Patch](https://github.com/vaibhav-y/pcg-random/wiki/Installation-Prerequisites#patchfile)
 
 Taken from the [base pcg-c repository](https://github.com/imneme/pcg-c/), by @imneme
 
